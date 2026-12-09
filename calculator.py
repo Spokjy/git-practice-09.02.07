@@ -1,4 +1,4 @@
-"""Калькулятор: сложение и умножение."""
+"""Калькулятор: сложение, умножение и деление."""
 
 
 def add(a, b):
@@ -9,3 +9,14 @@ def add(a, b):
 def multiply(a, b):
     """Возвращает произведение a и b."""
     return a * b
+
+
+def divide(a, b):
+    """Возвращает частное a / b.
+
+    Raises:
+        ZeroDivisionError: если делитель равен нулю.
+    """
+    if b == 0:
+        raise ZeroDivisionError("Деление на ноль невозможно")
+    return a / b
