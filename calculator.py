@@ -12,7 +12,11 @@ def multiply(a, b):
 
 
 def divide(a, b):
-    """Возвращает частное a / b."""
+    """Возвращает частное a / b.
+
+    Raises:
+        ZeroDivisionError: если делитель равен нулю.
+    """
     if b == 0:
-        return None
+        raise ZeroDivisionError("Деление на ноль невозможно")
     return a / b
