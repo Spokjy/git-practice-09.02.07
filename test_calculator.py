@@ -1,6 +1,6 @@
 import pytest
 
-from calculator import add, divide, multiply
+from calculator import add, divide, multiply, subtract
 
 
 def test_add():
@@ -18,3 +18,7 @@ def test_divide():
 def test_divide_by_zero_raises():
     with pytest.raises(ZeroDivisionError, match="Деление на ноль"):
         divide(1, 0)
+
+
+def test_subtract():
+    assert subtract(10, 4) == 6
